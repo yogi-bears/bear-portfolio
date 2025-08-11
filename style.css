@@ -1,0 +1,180 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #fff7ee;
+  color: #193845;
+  line-height: 1.6;
+}
+
+/* header section */
+header {
+    background-color: #2a4aa1;
+    color: #fef7ee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem; /*horizontal spacing only */
+}
+
+#yogi-bear {
+    width: 100px;
+    padding-right: 1rem;
+}
+
+nav {
+  display: flex;
+  justify-content: flex-end;
+  color:#fef7ee
+}
+
+.nav {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+/* links */
+a {
+  color: #fff7ee;
+  text-decoration: none;
+}
+
+.nav a:hover {
+    color:#d15e60;
+}
+
+
+/* intro section */
+#intro-container {
+    text-align: center;
+    margin: 10rem;
+}
+
+#bear-logo {
+    padding: 2rem;
+    height: 500px;
+    margin: 0;
+}
+
+#intro-text {
+    font-size: 25px;
+    padding-bottom: 2rem;
+    color: #d15e60;
+}
+
+/* About Section */
+#about-container {
+    background-color: #15285b;
+    padding: 5rem;
+}
+
+#abt-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    max-width: 900px;
+    margin: 0 auto;
+    color: #fef7ee;
+}
+
+#abt-header {
+    font-size: 50px;
+    padding: 2rem;
+    text-align: center;
+    color:#d15e60;
+}
+
+#kai-img {
+    width: 300px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+#about-bio {
+    max-width: 450px;
+    text-align: left;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  #abt-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  #about-bio {
+    text-align: center;
+    max-width: 100%;
+  }
+
+  #kai-img {
+    max-width: 250px;
+  }
+}
+
+/*projects section */
+#projects-container {
+    padding: 2rem 1rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  #projects-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+.project-card {
+  background-color: #fef7ee;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px #dec0ae;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.project-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.project-info {
+  padding: 1rem;
+}
+
+.project-title {
+  margin: 0 0 0.5rem 0;
+}
+
+.project-description {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.project-links a {
+  margin-right: 1rem;
+  text-decoration: none;
+  color: #0057E1;
+  font-weight: bold;
+}
+
+.project-links a:hover {
+    color: #d15e60;
+}
